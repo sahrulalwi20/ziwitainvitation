@@ -38,7 +38,7 @@ const Index = () => {
 
       {/* Footer */}
       <footer className="py-8 text-center px-4 bg-card border-t border-border/50">
-        <p className="text-sm text-muted-foreground">© 2025 ZWITAUndangan Website. Semua hak dilindungi.</p>
+        <p className="text-sm text-muted-foreground">© 2025 ZWITA Undangan Website. Semua hak dilindungi.</p>
       </footer>
     </div>;
 };
