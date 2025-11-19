@@ -151,3 +151,16 @@ export const getThemeColor = (tag: string): string => {
   };
   return colors[tag] || "#f3f4f6";
 };
+
+export const getThemePrice = (tag: string): string => {
+  const prices: Record<string, string> = {
+    "Pernikahan Adat": "Rp. 95.000",
+    "Pernikahan Floral": "Rp. 85.000",
+    "Pernikahan Luxury": "Rp. 75.000",
+    "Pernikahan Motion": "Rp. 145.000",
+    "Pernikahan Premium": "Rp. 95.000",
+    "Pernikahan Spesial": "Rp. 65.000",
+    "Pernikahan Vintage Art": "Rp. 95.000",
+  };
+  return prices[tag] || "";
+};
